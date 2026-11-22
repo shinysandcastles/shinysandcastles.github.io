@@ -1,0 +1,139 @@
+Rank,Team,Record,Rating,Normalized,Conference
+1,Georgia,10-1,574.69,1.0,SEC
+2,Notre Dame,10-1,486.48,0.846,FBS Independents
+3,Tennessee,9-2,484.18,0.842,SEC
+4,Alabama,9-2,476.61,0.829,SEC
+5,Miami,10-1,466.08,0.811,ACC
+6,Wake Forest,10-1,464.53,0.808,ACC
+7,LSU,6-5,450.0,0.783,SEC
+8,Texas,9-2,433.13,0.754,SEC
+9,Utah,11-0,429.98,0.748,Big 12
+10,Iowa,9-2,406.17,0.707,Big Ten
+11,Indiana,9-2,384.98,0.67,Big Ten
+12,Oregon,8-3,363.44,0.632,Big Ten
+13,BYU,9-2,356.31,0.62,Big 12
+14,Louisville,8-3,347.95,0.605,ACC
+15,Ole Miss,7-4,340.43,0.592,SEC
+16,Duke,7-4,326.48,0.568,ACC
+17,UCLA,10-1,323.84,0.563,Big Ten
+18,Ohio State,7-4,319.18,0.555,Big Ten
+19,Baylor,6-5,315.73,0.549,Big 12
+20,Missouri,7-4,298.33,0.519,SEC
+21,Texas Tech,10-1,292.62,0.509,Big 12
+22,Oklahoma State,7-4,291.93,0.508,Big 12
+23,Houston,8-3,289.22,0.503,Big 12
+24,Florida,7-4,287.54,0.5,SEC
+25,Auburn,7-4,285.96,0.498,SEC
+26,Nebraska,7-4,273.34,0.476,Big Ten
+27,Arizona,8-3,266.61,0.464,Big 12
+28,TCU,5-6,254.72,0.443,Big 12
+29,South Carolina,6-5,250.16,0.435,SEC
+30,Kentucky,7-4,246.11,0.428,SEC
+31,Oklahoma,7-4,244.26,0.425,SEC
+32,Wisconsin,7-4,235.19,0.409,Big Ten
+33,Kansas,4-7,231.77,0.403,Big 12
+34,Texas A&M,4-7,230.12,0.4,SEC
+35,SMU,7-4,224.05,0.39,ACC
+36,North Carolina,5-6,223.91,0.39,ACC
+37,UCF,6-5,222.91,0.388,Big 12
+38,Northwestern,6-5,220.75,0.384,Big Ten
+39,Pittsburgh,6-5,216.61,0.377,ACC
+40,Virginia,6-5,207.08,0.36,ACC
+41,Clemson,7-4,190.4,0.331,ACC
+42,Illinois,6-5,182.58,0.318,Big Ten
+43,USC,8-3,179.54,0.312,Big Ten
+44,Arizona State,6-5,176.09,0.306,Big 12
+45,Washington,7-4,165.51,0.288,Big Ten
+46,Iowa State,5-6,154.0,0.268,Big 12
+47,Florida State,5-6,154.0,0.268,ACC
+48,Mississippi State,5-6,153.27,0.267,SEC
+49,Syracuse,5-6,152.25,0.265,ACC
+50,NC State,5-6,142.78,0.248,ACC
+51,Penn State,6-5,139.28,0.242,Big Ten
+52,Virginia Tech,6-5,138.12,0.24,ACC
+53,Arkansas,4-7,133.88,0.233,SEC
+54,Louisiana Tech,9-2,130.6,0.227,Sun Belt
+55,Liberty,10-1,130.49,0.227,Conference USA
+56,West Virginia,5-6,126.61,0.22,Big 12
+57,Kansas State,4-7,123.37,0.215,Big 12
+58,Cincinnati,6-5,122.85,0.214,Big 12
+59,New Mexico,9-2,119.14,0.207,Mountain West
+60,Minnesota,6-5,112.19,0.195,Big Ten
+61,Vanderbilt,4-7,99.39,0.173,SEC
+62,Michigan,6-5,92.72,0.161,Big Ten
+63,Boise State,9-2,91.9,0.16,Pac-12
+64,Purdue,3-8,87.45,0.152,Big Ten
+65,Colorado,4-7,85.95,0.15,Big 12
+66,Texas State,7-4,83.85,0.146,Pac-12
+67,Georgia Southern,7-4,76.17,0.133,Sun Belt
+68,James Madison,8-3,72.45,0.126,Sun Belt
+69,Maryland,4-7,70.88,0.123,Big Ten
+70,Georgia Tech,3-8,63.94,0.111,ACC
+71,Tulsa,7-4,52.84,0.092,American Athletic
+72,Boston College,5-6,50.15,0.087,ACC
+73,North Texas,7-4,40.56,0.071,American Athletic
+74,Stanford,6-5,39.07,0.068,ACC
+75,Oregon State,6-5,35.55,0.062,Pac-12
+76,North Dakota State,9-2,31.14,0.054,Mountain West
+77,Memphis,8-3,22.85,0.04,American Athletic
+78,UConn,6-5,9.62,0.017,FBS Independents
+79,Air Force,9-2,6.8,0.012,Mountain West
+80,UTSA,9-2,-3.68,-0.006,American Athletic
+81,Michigan State,3-8,-11.32,-0.02,Big Ten
+82,Louisiana,8-3,-29.73,-0.052,Sun Belt
+83,Rutgers,3-8,-32.79,-0.057,Big Ten
+84,Navy,4-6,-35.2,-0.061,American Athletic
+85,Army,5-5,-39.34,-0.068,American Athletic
+86,California,3-8,-44.35,-0.077,ACC
+87,Florida Atlantic,7-4,-52.46,-0.091,American Athletic
+88,Jacksonville State,8-3,-54.82,-0.095,Conference USA
+89,Toledo,9-2,-56.19,-0.098,Mid-American
+90,Georgia State,5-6,-74.56,-0.13,Sun Belt
+91,Delaware,6-5,-82.87,-0.144,Conference USA
+92,Fresno State,6-5,-84.79,-0.148,Pac-12
+93,Western Michigan,8-3,-94.42,-0.164,Mid-American
+94,Kennesaw State,5-6,-100.87,-0.176,Conference USA
+95,Washington State,2-9,-101.69,-0.177,Pac-12
+96,East Carolina,7-4,-101.72,-0.177,American Athletic
+97,App State,7-4,-104.03,-0.181,Sun Belt
+98,South Florida,6-5,-110.8,-0.193,American Athletic
+99,San Diego State,6-5,-112.24,-0.195,Pac-12
+100,UAB,6-5,-121.71,-0.212,American Athletic
+101,Coastal Carolina,4-7,-127.96,-0.223,Sun Belt
+102,South Alabama,6-5,-128.0,-0.223,Sun Belt
+103,UNLV,7-4,-135.67,-0.236,Mountain West
+104,Utah State,4-7,-137.84,-0.24,Pac-12
+105,Miami (OH),7-4,-139.44,-0.243,Mid-American
+106,Nevada,5-6,-158.86,-0.276,Mountain West
+107,Arkansas State,4-7,-160.98,-0.28,Sun Belt
+108,Buffalo,8-3,-162.17,-0.282,Mid-American
+109,Tulane,6-5,-162.6,-0.283,American Athletic
+110,Ohio,8-3,-164.76,-0.287,Mid-American
+111,Middle Tennessee,6-5,-170.98,-0.298,Conference USA
+112,Western Kentucky,4-7,-177.23,-0.308,Conference USA
+113,Wyoming,7-4,-187.83,-0.327,Mountain West
+114,Florida International,4-7,-204.12,-0.355,Conference USA
+115,Troy,4-7,-206.93,-0.36,Sun Belt
+116,Missouri State,4-7,-209.65,-0.365,Conference USA
+117,Colorado State,3-8,-211.39,-0.368,Pac-12
+118,Southern Miss,3-8,-215.25,-0.375,Sun Belt
+119,Marshall,6-5,-216.6,-0.377,Sun Belt
+120,Old Dominion,3-8,-218.94,-0.381,Sun Belt
+121,New Mexico State,3-8,-219.27,-0.382,Conference USA
+122,Rice,2-9,-220.05,-0.383,American Athletic
+123,Massachusetts,5-6,-223.76,-0.389,Mid-American
+124,Central Michigan,5-6,-226.22,-0.394,Mid-American
+125,Temple,2-9,-236.85,-0.412,American Athletic
+126,San José State,5-7,-245.05,-0.426,Mountain West
+127,Hawai'i,3-8,-252.38,-0.439,Mountain West
+128,Sam Houston,1-10,-293.39,-0.511,Conference USA
+129,Eastern Michigan,4-7,-305.69,-0.532,Mid-American
+130,UL Monroe,2-9,-316.26,-0.55,Sun Belt
+131,Ball State,3-8,-327.6,-0.57,Mid-American
+132,Charlotte,1-10,-338.26,-0.589,American Athletic
+133,Bowling Green,3-8,-346.86,-0.604,Mid-American
+134,Akron,2-9,-358.17,-0.623,Mid-American
+135,Northern Illinois,0-11,-386.95,-0.673,Mountain West
+136,Kent State,3-8,-430.28,-0.749,Mid-American
+137,UTEP,1-10,-441.3,-0.768,Mountain West
+138,Sacramento State,2-9,-465.82,-0.811,Mid-American
