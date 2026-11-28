@@ -90,6 +90,28 @@ function buildTable(rows) {
 }
 
 
+// RPI model version used for each week's rankings
+const modelVersions = {
+    1: "v0.8",
+    2: "v0.8",
+    3: "v0.8",
+    4: "v0.8",
+    5: "v0.8",
+    6: "v0.8",
+    7: "v0.8",
+    8: "v0.8",
+    9: "v0.8",
+    10: "v0.8",
+    11: "v0.8",
+    12: "v0.9",
+    13: "v0.9",
+    14: "TBD",
+    15: "TBD",
+    final: "TBD"
+};
+
+
+
 function loadWeek(week) {
 
     let file;
@@ -110,8 +132,15 @@ showingAll = false;
 buildTable(currentRows);
 
 document.getElementById("show-more-button").innerHTML = "Show All Rankings";
+            
+// Display the model version used for the selected week
+document.getElementById("model-version").textContent =
+    `Model Version: RPI ${modelVersions[week]}`;
 
-            if (week === "final") {
+
+
+
+if (week === "final") {
     document.getElementById("week-title").innerHTML = "Final Rankings";
 } else {
     document.getElementById("week-title").innerHTML = `Week ${week}`;
@@ -129,6 +158,7 @@ function toggleRankings() {
     } else {
         document.getElementById("show-more-button").innerHTML = "Show All Rankings";
     }
+    
 }
 loadWeek(1);
 
